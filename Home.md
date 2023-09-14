@@ -1,1 +1,1 @@
-Journal Entry
+hello world!
